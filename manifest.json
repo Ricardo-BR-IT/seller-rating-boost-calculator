@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0",
+  "slug": "seller-rating-boost-calculator",
+  "name": "Seller Rating Boost Calculator",
+  "platform": "mercadolivre",
+  "niche": "Mercado Livre DevCenter App Store • Seller Reputation & Response Optimization",
+  "pitch_summary": "See in 10 seconds how a 0.5‑star rating boost can add R$ 1,200/month in sales, and how fast you can achieve it by answering Q&A.",
+  "price_display": "R$ 29,90/mês",
+  "actions": [
+    "calculate_rating_improvement",
+    "estimate_sales_lift",
+    "suggest_response_plan"
+  ],
+  "sample_payload": {
+    "current_rating": 4.2,
+    "pending_qna": 12,
+    "avg_response_time_minutes": 15,
+    "monthly_sales": 5000,
+    "target_rating": 4.8,
+    "response_rate": 0.8
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/seller-rating-boost-calculator/checkout.php?plan=Pro&amount=97.0&currency=brl",
+  "value_hook": "Instantly See How Fast You Can Reach a 5‑Star Rating & Boost Sales—No Login Needed!",
+  "aha_metric_label": "Projected Monthly Sales Lift",
+  "free_tier_limit": "3 simulations per day",
+  "paywall_trigger": "After 3 simulations, prompt upgrade to unlock unlimited simulations and advanced response plans.",
+  "pricing_anchor_roi": "Pay R$ 29,90/month to save up to R$ 1,200/month in lost sales—ROI 4000%",
+  "faq_items": [
+    {
+      "question": "Como o rating influencia as vendas no Mercado Livre?",
+      "answer": "Um rating mais alto aumenta a confiança dos compradores, reduz o risco percebido e eleva a taxa de conversão, gerando mais vendas e receita."
+    },
+    {
+      "question": "Qual é o tempo ideal para responder perguntas de clientes?",
+      "answer": "Responder em até 15 minutos costuma ser o padrão de excelência; respostas rápidas mantêm o rating alto e evitam reclamações."
+    },
+    {
+      "question": "O que acontece se eu não responder as perguntas?",
+      "answer": "A falta de resposta pode levar a avaliações negativas, perda de pontos de confiança e até suspensão de conta se persistir."
+    }
+  ],
+  "seo_keywords": [
+    "melhorar rating mercado livre",
+    "calcular impacto rating",
+    "aumentar vendas rating",
+    "como responder Q&A mercado livre",
+    "evitar suspensão mercado livre"
+  ],
+  "whatsapp_share_text": "🚀 Descubra em 10 segundos quanto seu rating pode impulsionar suas vendas no Mercado Livre! Teste agora e compartilhe com seus colegas vendedores.",
+  "critic_score": 88,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 20,
+    "organic_seo_whatsapp_viral": 18,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 20
+  }
+}
